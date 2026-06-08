@@ -359,6 +359,4 @@ Este projeto foi desenvolvido como trabalho acadêmico.
 
 **Nelson Ribeiro Felix**  
 Aluno de Análise e Desenvolvimento de Sistemas  
-Disciplina: Desenvolvimento de Sistemas  
 Data: Junho de 2026
-
