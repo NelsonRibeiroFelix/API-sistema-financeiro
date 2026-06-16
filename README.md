@@ -1,6 +1,6 @@
 # API Sistema Financeiro
 
-**Autor:** Nelson Ribeiro Felix  
+**Autores:** Nelson Ribeiro Felix e Caizo Aclemeris Alves de Sousa Demetrio  
 **Matéria:** Desenvolvimento de Sistemas  
 **Data:** Junho de 2026
 
@@ -237,7 +237,7 @@ DELETE /api/receitas/1/
 
 1. **Clone o repositório:**
 ```bash
-git clone https://github.com/seu-usuario/API-sistema-financeiro.git
+git clone https://github.com/NelsonRibeiroFelix/API-sistema-financeiro.git
 cd API-sistema-financeiro
 ```
 
@@ -355,8 +355,8 @@ Este projeto foi desenvolvido como trabalho acadêmico.
 
 ---
 
-## 👤 Autor
+## 👥 Autores
 
-**Nelson Ribeiro Felix**  
-Aluno de Análise e Desenvolvimento de Sistemas  
+**Nelson Ribeiro Felix** e **Caizo Aclemeris Alves de Sousa Demetrio**  
+Alunos de Análise e Desenvolvimento de Sistemas  
 Data: Junho de 2026
